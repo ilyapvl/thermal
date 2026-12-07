@@ -82,12 +82,12 @@ $\displaystyle T_{\text{face}} = \frac{3\*T_P - T_{P2}}{2},$
 Каждая ячейка имеет объём $V$. Для пары соседей $p, q$ с расстоянием
 $d$ между центрами поток на единицу объёма в невязке ячейки $p$:
 
-$\displaystyle \frac{\lambda_{pq}\,(T_p - T_q)}{d^2}.$
+$\displaystyle \frac{\lambda_{pq}\*(T_p - T_q)}{d^2}.$
 
 В невязку $q$ добавляется противоположный поток. Граничная потеря
 добавляется как поток через грань, делённый на её размер.
 
-$\displaystyle F_p = \frac{H(T_p) - H(T_p^{\text{old}})}{c_p} + \frac{\Delta t}{\rho\,c_p}\left[\sum_q \frac{\lambda_{pq}(T_p - T_q)}{d^2} + \text{loss}_p - q_p\right] = 0,$
+$\displaystyle F_p = \frac{H(T_p) - H(T_p^{\text{old}})}{c_p} + \frac{\Delta t}{\rho\*c_p}\left[\sum_q \frac{\lambda_{pq}(T_p - T_q)}{d^2} + \text{loss}_p - q_p\right] = 0,$
 
 ` loss_p = [h·(T_face − T_amb) + ε·σ·(T_face⁴ − T_amb⁴)] / h_n `
 
