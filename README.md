@@ -84,7 +84,7 @@ $d$ между центрами поток на единицу объёма в �
 
 $\displaystyle \frac{\lambda_{pq}\*(T_p - T_q)}{d^2}.$
 
-В невязку $q$ добавляется противоположный поток. Граничная потеря
+Граничная потеря
 добавляется как поток через грань, делённый на её размер.
 
 $\displaystyle F_p = \frac{H(T_p) - H(T_p^{\text{old}})}{c_p} + \frac{\Delta t}{\rho\*c_p}\left[\sum_q \frac{\lambda_{pq}(T_p - T_q)}{d^2} + \text{loss}_p - q_p\right] = 0,$
